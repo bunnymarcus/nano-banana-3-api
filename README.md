@@ -12,6 +12,8 @@
 - 1K / 2K / 4K output, 11 aspect ratios, webhooks, idempotent retries
 - Pay as you go, no subscription; cards, crypto and Russian cards / SBP accepted
 
+<p align="center"><img src="assets/compare/nano-banana-3-info.jpg" width="49%" alt="Nano Banana 3 example: infographic with clean text"> <img src="assets/compare/nano-banana-3-city.jpg" width="49%" alt="Nano Banana 3 example: aerial photo of a coastal city"><br><sub>Made with Nano Banana 3 — <a href="#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison">see the full same-prompt comparison with Nano Banana Pro, 2.1, 2 and Lite</a></sub></p>
+
 > **Status — December 8, 2026:** Google released Nano Banana 3 today. It is coming to Runblob next, and Runblob will launch it **cheaper than Google's own API price** ($0.0336 per 1K image). Until the switch, every example here runs on **Nano Banana Pro** — change one line (`model=`) when Nano Banana 3 goes live. [Get notified / get a key →](https://go.runblob.io/gh-nb3)
 
 ---
@@ -26,7 +28,7 @@
 - [Node.js](#nodejs) · [cURL](#curl)
 - [API reference](#api-reference)
 - [Nano Banana 3 vs Nano Banana Pro vs Nano Banana 2.1](#nano-banana-3-vs-nano-banana-pro-vs-nano-banana-21)
-- [Same prompt comparison: Pro vs 2.1 vs 2 vs Lite (with images)](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison)
+- [Same prompt comparison: Nano Banana 3 vs Pro vs 2.1 vs 2 vs Lite (with images)](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison)
 - [FAQ](#faq)
 - [На русском](#nano-banana-3-api-на-русском)
 
@@ -204,9 +206,10 @@ Errors: `400` invalid input · `401` bad key · `402` `INSUFFICIENT_CREDITS` · 
 
 ## Nano Banana 3 vs Nano Banana Pro vs 2.1 vs 2 — same prompt comparison
 
-Five prompts written in the style of Google's Nano Banana 3 demos (stickers, typography, detail, infographics, brand colour), each run **once, unedited** on every Nano Banana model live on Runblob on December 8, 2026. Prices are per image on the Runblob Pro tier.
+Five prompts written in the style of Google's Nano Banana 3 demos — stickers, typography, detail, infographics, brand colour — each run **once, unedited** on **Nano Banana 3** and on every Nano Banana model live on Runblob, on December 8, 2026.
 
-Nano Banana 3 is not on Runblob yet, so there is **no Nano Banana 3 column with fake images** — instead, each test lists what Nano Banana 3 adds for that task. Its own samples will be added here the day it goes live.
+- **Nano Banana 3** images were made in the **Gemini app** (Nano Banana 3 is not on the Runblob API yet): first result, no retries, only resized for the web.
+- **Nano Banana Pro / 2.1 / 2 / 2 Lite** images were made through the Runblob API; prices are per image on the Runblob Pro tier.
 
 ### Sticker sheet
 
@@ -214,24 +217,30 @@ Nano Banana 3 is not on Runblob yet, so there is **no Nano Banana 3 column with 
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/compare/nano-banana-stickers-pro.jpg" alt="Nano Banana Pro — Nano Banana sticker sheet" width="100%"><br><b>Nano Banana Pro</b> · 2K · from $0.015</td>
-<td width="50%" align="center"><img src="assets/compare/nano-banana-stickers-v2_1.jpg" alt="Nano Banana 2.1 — Nano Banana sticker sheet" width="100%"><br><b>Nano Banana 2.1</b> · 2K · from $0.011</td>
+<td colspan="2" align="center"><img src="assets/compare/nano-banana-3-stickers.jpg" alt="Nano Banana 3 — sticker sheet" width="100%"><br><b>Nano Banana 3</b> · Gemini app · Google API $0.0336+ → <a href="#nano-banana-3-on-runblob">cheaper on Runblob soon</a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/compare/nano-banana-stickers-v2.jpg" alt="Nano Banana 2 — Nano Banana sticker sheet" width="100%"><br><b>Nano Banana 2</b> · 2K · from $0.011</td>
-<td width="50%" align="center"><img src="assets/compare/nano-banana-stickers-v2_lite.jpg" alt="Nano Banana 2 Lite — Nano Banana sticker sheet" width="100%"><br><b>Nano Banana 2 Lite</b> · 1K · from $0.006</td>
+<td width="50%" align="center"><img src="assets/compare/nano-banana-stickers-pro.jpg" alt="Nano Banana Pro — sticker sheet" width="100%"><br><b>Nano Banana Pro</b> · 2K · from $0.015</td>
+<td width="50%" align="center"><img src="assets/compare/nano-banana-stickers-v2_1.jpg" alt="Nano Banana 2.1 — sticker sheet" width="100%"><br><b>Nano Banana 2.1</b> · 2K · from $0.011</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/compare/nano-banana-stickers-v2.jpg" alt="Nano Banana 2 — sticker sheet" width="100%"><br><b>Nano Banana 2</b> · 2K · from $0.011</td>
+<td width="50%" align="center"><img src="assets/compare/nano-banana-stickers-v2_lite.jpg" alt="Nano Banana 2 Lite — sticker sheet" width="100%"><br><b>Nano Banana 2 Lite</b> · 1K · from $0.006</td>
 </tr>
 </table>
 
-Pro, 2.1 and 2 hit all six characters with clean die-cut borders. Lite is the budget pick: one skater drifted into a non-banana kid and the cup reads “COFFCE”.
+**Nano Banana 3** draws all six with one consistent character design and adds small storytelling details (music notes, motion lines, sparkles) without being asked. Pro, 2.1 and 2 also hit all six characters with clean die-cut borders. Lite is the budget pick: one skater drifted into a non-banana kid and the cup reads “COFFCE”.
 
-**Nano Banana 3:** asks for `background: transparent` and returns every sticker as a **transparent PNG**, or splits the sheet into separate objects with **segmentation** — print-ready cutouts with no background removal step.
+Beyond this test, Nano Banana 3 can return every sticker as a **transparent PNG** (`background: transparent`) or cut them out one by one with **segmentation** — print-ready, no background removal step.
 
 ### Typography poster
 
 > **Prompt** (3:4): Minimalist Swiss-style concert poster. Large bold headline text "NANO BANANA" at the top, subtitle "LIVE IN TOKYO · 12.08.2026" below it, a single giant yellow banana built from simple geometric shapes in the center, off-white paper background, red and black accents, subtle print grain texture.
 
 <table>
+<tr>
+<td colspan="2" align="center"><img src="assets/compare/nano-banana-3-poster.jpg" alt="Nano Banana 3 — Swiss-style poster with text" width="100%"><br><b>Nano Banana 3</b> · Gemini app · Google API $0.0336+ → <a href="#nano-banana-3-on-runblob">cheaper on Runblob soon</a></td>
+</tr>
 <tr>
 <td width="50%" align="center"><img src="assets/compare/nano-banana-poster-pro.jpg" alt="Nano Banana Pro — Swiss-style poster with text" width="100%"><br><b>Nano Banana Pro</b> · 2K · from $0.015</td>
 <td width="50%" align="center"><img src="assets/compare/nano-banana-poster-v2_1.jpg" alt="Nano Banana 2.1 — Swiss-style poster with text" width="100%"><br><b>Nano Banana 2.1</b> · 2K · from $0.011</td>
@@ -242,15 +251,18 @@ Pro, 2.1 and 2 hit all six characters with clean die-cut borders. Lite is the bu
 </tr>
 </table>
 
-Headline and date are correct on all four. Pro, 2 and Lite also keep the small print clean; 2.1 garbles some fine print (“BUINDING”), so pick Pro or 2 for text-heavy layouts.
+**Nano Banana 3** sets the cleanest type of the five — huge headline, exact date, a real Swiss grid with small labels (one label, “01 / TOKYO”, is repeated). Its banana is flat rather than built from geometric shapes; Pro and 2 followed that part more literally. Pro, 2 and Lite keep the small print clean; 2.1 garbles some fine print (“BUINDING”).
 
-**Nano Banana 3:** exports the same poster as a **layered SVG** with live `<text>` — fix a typo or change the date in a vector editor instead of regenerating. **Font control** restyles text by font name.
+Beyond this test, Nano Banana 3 exports a poster as a **layered SVG** with live `<text>` — fix a typo or change the date in a vector editor instead of regenerating — and restyles text by **font name**.
 
 ### Detail & realism
 
 > **Prompt** (16:9): Wide aerial photograph of a dense coastal city at golden hour: hundreds of small boats in the harbor, a red lighthouse, narrow streets with tiny people, terracotta roofs, sharp detail everywhere, realistic DSLR photo.
 
 <table>
+<tr>
+<td colspan="2" align="center"><img src="assets/compare/nano-banana-3-city.jpg" alt="Nano Banana 3 — aerial photo of a coastal city" width="100%"><br><b>Nano Banana 3</b> · Gemini app · Google API $0.0336+ → <a href="#nano-banana-3-on-runblob">cheaper on Runblob soon</a></td>
+</tr>
 <tr>
 <td width="50%" align="center"><img src="assets/compare/nano-banana-city-pro.jpg" alt="Nano Banana Pro — aerial photo of a coastal city" width="100%"><br><b>Nano Banana Pro</b> · 2K · from $0.015</td>
 <td width="50%" align="center"><img src="assets/compare/nano-banana-city-v2_1.jpg" alt="Nano Banana 2.1 — aerial photo of a coastal city" width="100%"><br><b>Nano Banana 2.1</b> · 2K · from $0.011</td>
@@ -261,15 +273,18 @@ Headline and date are correct on all four. Pro, 2 and Lite also keep the small p
 </tr>
 </table>
 
-All four produce a believable golden-hour harbour with the red lighthouse. Pro and 2 hold the most micro-detail (boats, people, roofs); Lite is softer at 1K.
+**Nano Banana 3** gives the most photographic result: atmospheric haze on the coastline, a red lighthouse on the breakwater, café umbrellas and tiny people that hold up when you zoom in. Pro and 2 are close behind on micro-detail; 2.1 is a bit painterly; Lite is softer at 1K.
 
-**Nano Banana 3:** native **8K** output and **upscaling** of an existing image to 2K / 4K / 8K without changing the composition — print-size wide shots in one call.
+Beyond this test, Nano Banana 3 outputs native **8K** and **upscales** an existing image to 2K / 4K / 8K without changing the composition.
 
 ### Infographic
 
 > **Prompt** (16:9): Clean flat infographic titled 'How a banana ripens' with 5 numbered stages from green to brown, each stage labeled with a short caption and the number of days, white background, modern sans-serif typography.
 
 <table>
+<tr>
+<td colspan="2" align="center"><img src="assets/compare/nano-banana-3-info.jpg" alt="Nano Banana 3 — infographic How a banana ripens" width="100%"><br><b>Nano Banana 3</b> · Gemini app · Google API $0.0336+ → <a href="#nano-banana-3-on-runblob">cheaper on Runblob soon</a></td>
+</tr>
 <tr>
 <td width="50%" align="center"><img src="assets/compare/nano-banana-info-pro.jpg" alt="Nano Banana Pro — infographic How a banana ripens" width="100%"><br><b>Nano Banana Pro</b> · 2K · from $0.015</td>
 <td width="50%" align="center"><img src="assets/compare/nano-banana-info-v2_1.jpg" alt="Nano Banana 2.1 — infographic How a banana ripens" width="100%"><br><b>Nano Banana 2.1</b> · 2K · from $0.011</td>
@@ -280,9 +295,9 @@ All four produce a believable golden-hour harbour with the red lighthouse. Pro a
 </tr>
 </table>
 
-Every model gets the title, five numbered stages and day ranges right — a big step up from early image models. 2.1 and 2 add richer captions; Pro keeps it minimal.
+**Nano Banana 3** produces a publish-ready infographic: title, subtitle, five stages, day ranges, two-line captions and a “starchy → sweeter” axis, with no typos. Every Nano Banana model gets the title, stages and day ranges right; 2.1 and 2 add richer captions, Pro keeps it minimal.
 
-**Nano Banana 3:** **Google Search grounding** pulls real facts and figures into infographics, and **thinking levels** (`minimal` / `medium` / `high`) trade speed for layout accuracy.
+Beyond this test, Nano Banana 3 can ground infographics in **Google Search** for real facts and figures, and **thinking levels** (`minimal` / `medium` / `high`) trade speed for layout accuracy.
 
 ### Brand colour (HEX)
 
@@ -290,16 +305,29 @@ Every model gets the title, five numbered stages and day ranges right — a big 
 
 <table>
 <tr>
+<td colspan="2" align="center"><img src="assets/compare/nano-banana-3-mug.jpg" alt="Nano Banana 3 — orange ceramic mug product photo" width="100%"><br><b>Nano Banana 3</b> · Gemini app · Google API $0.0336+ → <a href="#nano-banana-3-on-runblob">cheaper on Runblob soon</a></td>
+</tr>
+<tr>
 <td width="50%" align="center"><img src="assets/compare/nano-banana-mug-pro.jpg" alt="Nano Banana Pro — orange ceramic mug product photo" width="100%"><br><b>Nano Banana Pro</b> · 2K · from $0.015</td>
 <td width="50%" align="center"><img src="assets/compare/nano-banana-mug-v2.jpg" alt="Nano Banana 2 — orange ceramic mug product photo" width="100%"><br><b>Nano Banana 2</b> · 2K · from $0.011</td>
 </tr>
 </table>
 
-Pro and 2 both land close to the requested orange-red as catalog shots. Today a HEX code in the prompt is a hint, not a guarantee.
+All three make a convincing catalog shot in the same orange-red range. Measured on the mug pixels, Nano Banana 3 and Pro land equally close to `#FF5A1F`, Nano Banana 2 a little darker — in a text-to-image prompt a HEX code is a hint for every model.
 
-**Nano Banana 3:** **brand control** recolours objects to an exact HEX code, and **mask editing** changes only the masked area (the mug) while every other pixel stays identical.
+Exact colour is where Nano Banana 3's **edit modes** come in: **brand control** recolours an object to an exact HEX code, and **mask editing** changes only the masked area while every other pixel stays identical.
 
-**Takeaway.** For text and layouts use **Nano Banana Pro**; for most work **Nano Banana 2 / 2.1** give near-Pro quality at a lower price; **2 Lite** is the cheapest way to draft at 1K. Nano Banana 3 adds the things none of them can do — transparency, layers, SVG, masks, 8K — and will run on Runblob with the same request and a new `model` value.
+### Verdict
+
+| | Nano Banana 3 | Nano Banana Pro | Nano Banana 2.1 | Nano Banana 2 | Nano Banana 2 Lite |
+| --- | --- | --- | --- | --- | --- |
+| Text & layout | best | very good | good, fine print slips | very good | good |
+| Photorealism | best | very good | good | very good | fair (1K) |
+| Follows every detail | very good | very good | good | very good | fair |
+| Transparency, layers, SVG, masks, 8K | yes | — | — | — | — |
+| Price per image | Google $0.0336+ · Runblob: lower, soon | from $0.013 | from $0.010 | from $0.010 | from $0.006 |
+
+**Nano Banana 3** is the new quality leader and the only one with transparency, layers, SVG, masks and 8K. Until it is live on Runblob, use **Nano Banana Pro** for text and layouts and **Nano Banana 2 / 2.1** for near-Pro quality at a lower price; **2 Lite** is the cheapest way to draft. Switching to Nano Banana 3 will be the same request with a new `model` value.
 
 Run the same prompts yourself: [`examples/generate.py`](examples/generate.py) — swap the prompt and `model=`.
 
@@ -323,8 +351,11 @@ Nano Banana 3 does all three natively; they appear in this client at launch on R
 **What can I use right now?**
 Nano Banana Pro and Nano Banana 2 / 2.1 — the same request, the same code. When Nano Banana 3 is live, change `model=`.
 
+**Is Nano Banana 3 better than Nano Banana Pro?**
+In our same-prompt test — yes on typography, infographics and photorealism, and it adds transparency, layers, SVG, masks and 8K that Pro does not have. See the images in the [comparison](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison).
+
 **Nano Banana Pro or Nano Banana 2 — which is better?**
-See the [same-prompt comparison](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison): Pro is the most reliable with text; 2 and 2.1 are close on photos and illustrations for less; 2 Lite is the cheapest at 1K.
+See the [same-prompt comparison](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison): Nano Banana 3 leads on text and realism; among models live on Runblob, Pro is the most reliable with text, 2 and 2.1 are close on photos and illustrations for less, 2 Lite is the cheapest at 1K.
 
 **Can I pay without a foreign card?**
 Yes: Runblob accepts crypto and Russian bank cards / SBP besides regular cards.
@@ -339,7 +370,7 @@ Yes: Runblob accepts crypto and Russian bank cards / SBP besides regular cards.
 - Уже сейчас доступны Nano Banana Pro (от $0,013), Nano Banana 2.1 и 2 (от $0,010) — тот же запрос, тот же код, меняется только `model`.
 - Без подписки, оплата по факту. Принимаем российские карты, СБП и криптовалюту — без зарубежной карты и без аккаунта Google Cloud.
 - Ошибочные генерации возвращаются на баланс автоматически.
-- [Сравнение Nano Banana Pro, 2.1, 2 и 2 Lite на одинаковых промптах](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison) — стикеры, постер с текстом, фото города, инфографика, точный цвет.
+- [Сравнение Nano Banana 3 с Nano Banana Pro, 2.1, 2 и 2 Lite на одинаковых промптах](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison) — стикеры, постер с текстом, фото города, инфографика, точный цвет.
 
 [Получить API-ключ →](https://go.runblob.io/gh-nb3)
 
@@ -353,4 +384,4 @@ Yes: Runblob accepts crypto and Russian bank cards / SBP besides regular cards.
 
 Nano Banana, Gemini and SynthID are trademarks of Google LLC. This project is an independent API client by Runblob and is not affiliated with or endorsed by Google.
 
-<!-- keywords: nano banana 3, nano banana 3 api, nano-banana-3, gemini nano banana 3, gemini-nano-banana-3, nano banana 3 api price, nano banana 3 python, nano banana 3 node, nano banana pro api, nano banana 2 api, nano banana 2.1, nano banana 2 lite, nano banana pro vs nano banana 2, nano banana 3 vs nano banana pro, nano banana comparison, nano banana examples, gemini image api, nb3 -->
+<!-- keywords: nano banana 3, nano banana 3 api, nano-banana-3, gemini nano banana 3, gemini-nano-banana-3, nano banana 3 api price, nano banana 3 python, nano banana 3 node, nano banana pro api, nano banana 2 api, nano banana 2.1, nano banana 2 lite, nano banana pro vs nano banana 2, nano banana 3 vs nano banana pro, nano banana comparison, nano banana examples, nano banana 3 examples, nano banana 3 vs nano banana 2, nano banana 3 review, gemini image api, nb3 -->
