@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+*.png
+*.jpg
+!assets/*.png
+!assets/*.jpg
