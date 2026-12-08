@@ -378,8 +378,6 @@ Yes: Runblob accepts crypto and Russian bank cards / SBP besides regular cards.
 
 ## Related
 
-## Related
-
 - [Nano Banana 3 guide](https://runblob.github.io/nano-banana-3/) ([repo](https://github.com/runblob/nano-banana-3)) — features, price, examples, prompts and FAQ
 - [runblob/agent-skills](https://github.com/runblob/agent-skills) — Nano Banana, GPT Image, Kling, Seedance in Claude Code, Cursor, Codex and 15+ agents
 - [runblob/cli](https://github.com/runblob/cli) — `npx runblob` image and video generation from the terminal, MCP server
