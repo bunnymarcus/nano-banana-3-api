@@ -75,16 +75,17 @@ Google's official Gemini API price for `gemini-nano-banana-3` (paid tier, Decemb
 | 4K | $0.113 | launch price below Google |
 | 8K | $0.3402 | launch price below Google |
 
-Live on Runblob today (per image, standard public price — volume tiers make it lower):
+Live on Runblob today — price per image, from:
 
 | Model | 1K | 2K | 4K |
 | --- | --- | --- | --- |
-| Nano Banana Pro (`pro`) | $0.0395 | $0.0495 | $0.0795 |
-| Nano Banana 2.1 (`v2_1`) | $0.020 | $0.025 | $0.040 |
-| Nano Banana 2 (`v2`) | $0.020 | $0.025 | $0.040 |
-| Nano Banana 2 Lite (`v2_lite`) | $0.015 | — | — |
+| Nano Banana Pro (`pro`) | **$0.013** | **$0.015** | **$0.018** |
+| Nano Banana 2.1 (`v2_1`) | **$0.010** | **$0.011** | **$0.015** |
+| Nano Banana 2 (`v2`) | **$0.010** | **$0.011** | **$0.0128** |
+| Nano Banana 2 Lite (`v2_lite`) | **$0.006** | — | — |
+| Nano Banana (`standard`) | **$0.0065** | — | — |
 
-A failed generation is refunded automatically. Current prices: [runblob.io](https://go.runblob.io/gh-nb3).
+Prices on the Runblob Pro tier (up to −77%). Pay as you go, no subscription; a failed generation is refunded automatically. Current prices: [runblob.io](https://go.runblob.io/gh-nb3).
 
 ## Quick start (Python)
 
@@ -149,7 +150,7 @@ curl -X POST https://platform.runblob.io/v1/gemini/generate \
   -H "Content-Type: application/json" \
   -d '{"prompt": "Isometric cutaway of a cozy ramen shop at night", "model": "pro", "quality": "2k", "aspect_ratio": "1:1"}'
 
-# → {"task_uuid": "…", "status": "pending", "price": "0.0495"}
+# → {"task_uuid": "…", "status": "pending", "price": "0.0150"}
 
 curl https://platform.runblob.io/v1/gemini/generations/TASK_UUID \
   -H "Authorization: Bearer $RUNBLOB_API_KEY"
@@ -230,7 +231,7 @@ Yes: Runblob accepts crypto and Russian bank cards / SBP besides regular cards.
 **Nano Banana 3** — новая модель Google для генерации и редактирования изображений (вышла 8 декабря 2026): 8K, прозрачный PNG, разбор картинки на слои, слоёный SVG с редактируемым текстом, правка по маске, апскейл до 8K.
 
 - **Nano Banana 3 API на Runblob** появится следующей — **дешевле официальной цены Google** ($0,0336 за картинку 1K).
-- Уже сейчас доступны Nano Banana Pro, Nano Banana 2.1 и 2 — тот же запрос, тот же код, меняется только `model`.
+- Уже сейчас доступны Nano Banana Pro (от $0,013), Nano Banana 2.1 и 2 (от $0,010) — тот же запрос, тот же код, меняется только `model`.
 - Без подписки, оплата по факту. Принимаем российские карты, СБП и криптовалюту — без зарубежной карты и без аккаунта Google Cloud.
 - Ошибочные генерации возвращаются на баланс автоматически.
 
