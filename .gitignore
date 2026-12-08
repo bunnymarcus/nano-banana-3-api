@@ -6,3 +6,4 @@ __pycache__/
 *.jpg
 !assets/*.png
 !assets/*.jpg
+!assets/**/*.jpg
