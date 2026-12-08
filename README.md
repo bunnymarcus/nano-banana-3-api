@@ -14,7 +14,7 @@
 
 <p align="center"><img src="assets/compare/nano-banana-3-info.jpg" width="49%" alt="Nano Banana 3 example: infographic with clean text"> <img src="assets/compare/nano-banana-3-city.jpg" width="49%" alt="Nano Banana 3 example: aerial photo of a coastal city"><br><sub>Made with Nano Banana 3 — <a href="#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison">see the full same-prompt comparison with Nano Banana Pro, 2.1, 2 and Lite</a></sub></p>
 
-> **Status — December 8, 2026:** Google released Nano Banana 3 today. It is coming to Runblob next, and Runblob will launch it **cheaper than Google's own API price** ($0.0336 per 1K image). Until the switch, every example here runs on **Nano Banana Pro** — change one line (`model=`) when Nano Banana 3 goes live. [Get notified / get a key →](https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=status&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)
+> **Status — December 8, 2026:** Google released Nano Banana 3 today. It is coming to Runblob next, and Runblob will launch it **cheaper than Google's own API price** ($0.0336 per 1K image). Until the switch, every example here runs on **Nano Banana Pro** — change one line (`model=`) when Nano Banana 3 goes live. [Launch status / get notified →](https://runblob.io/en/models/nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=status&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)
 
 ---
 
@@ -370,6 +370,7 @@ Yes: Runblob accepts crypto and Russian bank cards / SBP besides regular cards.
 - Уже сейчас доступны Nano Banana Pro (от $0,013), Nano Banana 2.1 и 2 (от $0,010) — тот же запрос, тот же код, меняется только `model`.
 - Без подписки, оплата по факту. Принимаем российские карты, СБП и криптовалюту — без зарубежной карты и без аккаунта Google Cloud.
 - Ошибочные генерации возвращаются на баланс автоматически.
+- [Страница Nano Banana 3 на Runblob — статус запуска и демо](https://runblob.io/ru/models/nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=ru-page&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)
 - [Сравнение Nano Banana 3 с Nano Banana Pro, 2.1, 2 и 2 Lite на одинаковых промптах](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison) — стикеры, постер с текстом, фото города, инфографика, точный цвет.
 
 [Получить API-ключ →](https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=ru-cta&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)
@@ -378,7 +379,7 @@ Yes: Runblob accepts crypto and Russian bank cards / SBP besides regular cards.
 
 ## Related
 
-- [Nano Banana 3 guide](https://runblob.github.io/nano-banana-3/) ([repo](https://github.com/runblob/nano-banana-3)) — features, price, examples, prompts and FAQ
+- [Nano Banana 3 on Runblob](https://runblob.io/en/models/nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=related-page&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api) — launch status, official demos · [runblob/nano-banana-3](https://github.com/runblob/nano-banana-3) — guide, price, examples, prompts and FAQ
 - [runblob/agent-skills](https://github.com/runblob/agent-skills) — Nano Banana, GPT Image, Kling, Seedance in Claude Code, Cursor, Codex and 15+ agents
 - [runblob/cli](https://github.com/runblob/cli) — `npx runblob` image and video generation from the terminal, MCP server
 - Runblob MCP server: `https://mcp.runblob.io` — Nano Banana in Claude, Cursor and any MCP client
