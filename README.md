@@ -1,11 +1,11 @@
 # Nano Banana 3 API — Python, Node.js and cURL examples (Gemini Nano Banana 3)
 
-[![Get API key](https://img.shields.io/badge/Get%20API%20key-runblob.io-111827?style=flat-square)](https://go.runblob.io/gh-nb3)
+[![Get API key](https://img.shields.io/badge/Get%20API%20key-runblob.io-111827?style=flat-square)](https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=badge&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)
 [![Nano Banana 3](https://img.shields.io/badge/Nano%20Banana%203-coming%20to%20Runblob-f5c518?style=flat-square)](#nano-banana-3-on-runblob)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg?style=flat-square)](https://www.python.org/)
 
-**Nano Banana 3 API** client and examples: generate and edit images with Google's **Nano Banana 3** (`gemini-nano-banana-3`), **Nano Banana Pro** and **Nano Banana 2 / 2.1** through one REST API and one API key — [Runblob](https://go.runblob.io/gh-nb3).
+**Nano Banana 3 API** client and examples: generate and edit images with Google's **Nano Banana 3** (`gemini-nano-banana-3`), **Nano Banana Pro** and **Nano Banana 2 / 2.1** through one REST API and one API key — [Runblob](https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=intro&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api).
 
 - Python client in one file (`nano_banana.py`), Node.js and cURL examples
 - Text-to-image, image editing, multi-image composition (up to 10 reference images)
@@ -14,7 +14,7 @@
 
 <p align="center"><img src="assets/compare/nano-banana-3-info.jpg" width="49%" alt="Nano Banana 3 example: infographic with clean text"> <img src="assets/compare/nano-banana-3-city.jpg" width="49%" alt="Nano Banana 3 example: aerial photo of a coastal city"><br><sub>Made with Nano Banana 3 — <a href="#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison">see the full same-prompt comparison with Nano Banana Pro, 2.1, 2 and Lite</a></sub></p>
 
-> **Status — December 8, 2026:** Google released Nano Banana 3 today. It is coming to Runblob next, and Runblob will launch it **cheaper than Google's own API price** ($0.0336 per 1K image). Until the switch, every example here runs on **Nano Banana Pro** — change one line (`model=`) when Nano Banana 3 goes live. [Get notified / get a key →](https://go.runblob.io/gh-nb3)
+> **Status — December 8, 2026:** Google released Nano Banana 3 today. It is coming to Runblob next, and Runblob will launch it **cheaper than Google's own API price** ($0.0336 per 1K image). Until the switch, every example here runs on **Nano Banana Pro** — change one line (`model=`) when Nano Banana 3 goes live. [Get notified / get a key →](https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=status&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)
 
 ---
 
@@ -88,7 +88,7 @@ Live on Runblob today — price per image, from:
 | Nano Banana 2 Lite (`v2_lite`) | **$0.006** | — | — |
 | Nano Banana (`standard`) | **$0.0065** | — | — |
 
-Prices on the Runblob Pro tier (up to −77%). Pay as you go, no subscription; a failed generation is refunded automatically. Current prices: [runblob.io](https://go.runblob.io/gh-nb3).
+Prices on the Runblob Pro tier (up to −77%). Pay as you go, no subscription; a failed generation is refunded automatically. Current prices: [runblob.io](https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=pricing&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api).
 
 ## Quick start (Python)
 
@@ -96,7 +96,7 @@ Prices on the Runblob Pro tier (up to −77%). Pay as you go, no subscription; a
 git clone https://github.com/runblob/nano-banana-3-api.git
 cd nano-banana-3-api
 pip install -r requirements.txt
-export RUNBLOB_API_KEY="your_runblob_api_key"     # https://go.runblob.io/gh-nb3
+export RUNBLOB_API_KEY="your_runblob_api_key"     # https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=quickstart&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api
 python examples/generate.py
 ```
 
@@ -372,7 +372,7 @@ Yes: Runblob accepts crypto and Russian bank cards / SBP besides regular cards.
 - Ошибочные генерации возвращаются на баланс автоматически.
 - [Сравнение Nano Banana 3 с Nano Banana Pro, 2.1, 2 и 2 Lite на одинаковых промптах](#nano-banana-3-vs-nano-banana-pro-vs-21-vs-2--same-prompt-comparison) — стикеры, постер с текстом, фото города, инфографика, точный цвет.
 
-[Получить API-ключ →](https://go.runblob.io/gh-nb3)
+[Получить API-ключ →](https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=ru-cta&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)
 
 ---
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Nano Banana API with plain cURL.  RUNBLOB_API_KEY=... bash examples/curl.sh
 set -euo pipefail
-: "${RUNBLOB_API_KEY:?Get a key at https://go.runblob.io/gh-nb3}"
+: "${RUNBLOB_API_KEY:?Get a key at https://runblob.io/?utm_source=github&utm_medium=code&utm_campaign=nano-banana-3-api&utm_content=curl-example&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api}"
 API=https://platform.runblob.io/v1/gemini
 
 # 1. Create a task

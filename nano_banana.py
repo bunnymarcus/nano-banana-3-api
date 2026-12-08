@@ -8,7 +8,7 @@ One file, one dependency (`requests`). Copy it into your project or install from
     image = nb.generate("A glass greenhouse on moss, morning light", model="pro", quality="2k")
     print(image["result_image_url"])
 
-Get an API key: https://go.runblob.io/gh-nb3
+Get an API key: https://runblob.io/?utm_source=github&utm_medium=code&utm_campaign=nano-banana-3-api&utm_content=docstring&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api
 """
 
 from __future__ import annotations
@@ -41,7 +41,7 @@ class NanoBanana:
     def __init__(self, api_key: str | None = None, base_url: str = BASE_URL, timeout: float = 30.0):
         self.api_key = api_key or os.environ.get("RUNBLOB_API_KEY")
         if not self.api_key:
-            raise NanoBananaError("Set RUNBLOB_API_KEY or pass api_key=... (get one at https://go.runblob.io/gh-nb3)")
+            raise NanoBananaError("Set RUNBLOB_API_KEY or pass api_key=... (get one at https://runblob.io/?utm_source=github&utm_medium=code&utm_campaign=nano-banana-3-api&utm_content=missing-key-error&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)")
         self.base_url, self.timeout = base_url.rstrip("/"), timeout
         self.session = requests.Session()
         self.session.headers.update({"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"})
