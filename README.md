@@ -52,7 +52,7 @@ From Google's announcement and the Gemini API model card:
 
 | Feature | What it does |
 | --- | --- |
-| **8K output** | Native `1K` (default), `2K`, `4K` and **`8K`** images |
+| **Up to 8K** | Native `1K` (default) and `2K`; upscaling to `4K` and **`8K`** |
 | **Transparent PNG** | Native alpha channel: product shots, icons, stickers and cutouts with a transparent background |
 | **Layer decomposition** | Split one image into 3–6 full-canvas layers (background, objects, text) in a single call |
 | **Layered SVG** | Editable `image/svg+xml` with live `<text>` and grouped layers, plus a flat PNG preview |
@@ -275,7 +275,7 @@ Beyond this test, Nano Banana 3 exports a poster as a **layered SVG** with live 
 
 **Nano Banana 3** gives the most photographic result: atmospheric haze on the coastline, a red lighthouse on the breakwater, café umbrellas and tiny people that hold up when you zoom in. Pro and 2 are close behind on micro-detail; 2.1 is a bit painterly; Lite is softer at 1K.
 
-Beyond this test, Nano Banana 3 outputs native **8K** and **upscales** an existing image to 2K / 4K / 8K without changing the composition.
+Beyond this test, Nano Banana 3 goes up to **8K** (native 1K/2K, built-in upscaling to 4K/8K) and **upscales** an existing image without changing the composition.
 
 ### Infographic
 
